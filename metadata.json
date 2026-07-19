@@ -1,0 +1,6 @@
+{
+  "name": "Bright Tach & Accessories",
+  "description": "The complete four-part AI-powered business storefront, CRM dashboard, and mobile app workspace for Bright Tach & Accessories.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
